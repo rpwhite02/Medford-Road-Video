@@ -1,0 +1,20 @@
+export default {
+    autoPan: 'Auto Pan',
+    lookAtSelection: 'Look at feature(s) on select',
+    noVideoSelectedTooltip: 'No video selected',
+    panToPlaybackLocation: 'Pan to playback location',
+    pause: 'Pause',
+    play: 'Play',
+    seekBackward: 'Go backward',
+    seekForward: 'Go forward',
+    seekToSelection: 'Seek to feature(s) on select',
+    incrementOffsetLabel: 'Increment offset',
+    incrementOffset: 'Increment offset',
+    incrementOffsetUnits: 'Increment offset units',
+    seekOffset: 'Seek offset',
+    seekOffsetLabel: 'Seek offset',
+    seekOffsetUnits: 'Seek offset units',
+    selectVideoOnClick: 'Select video on click',
+    zoomToVideoExtents: 'Zoom to video extents',
+};
+  
